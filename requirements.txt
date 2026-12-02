@@ -1,0 +1,7 @@
+torch>=2.1
+numpy>=1.24
+pandas>=2.0
+matplotlib>=3.7
+importlib-resources
+# then: pip install --no-deps sionna==2.2.0   (5G LDPC; --no-deps avoids TensorFlow)
+# ray-tracing dataset only (rt_dataset.py): pip install sionna-rt

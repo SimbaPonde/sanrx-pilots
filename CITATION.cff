@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "How Few Pilots Does a High-Doppler Uplink Need? Data-Aided Neural Receivers with Optional Sensing"
+authors:
+  - family-names: Ponde
+    given-names: Ezekiel Simbarashe
+    affiliation: "Katz School of Science and Health, Yeshiva University"
+year: 2026
+repository-code: "https://github.com/SimbaPonde/sanrx-pilots"
+license: MIT
